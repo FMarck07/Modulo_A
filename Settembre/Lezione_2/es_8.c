@@ -13,6 +13,7 @@
  *
  * @return Restituisce 0 al termine normale dell'esecuzione; restituisce un valore diverso in caso di errore.
  */
+
 int main(int argc, char *argv[]){
     float distanza, area;
     int tempo_spostamento, distanza_p;

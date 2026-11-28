@@ -10,6 +10,7 @@
  *
  * @return La funzione non restituisce un valore; aggiorna vettore e dim.
  */
+
 void lettura(int vettore[], int *dim){
     printf("Inserisci gli elementi del vettore (0 per terminare):\n");
     int i = 0, temp;
@@ -31,6 +32,7 @@ void lettura(int vettore[], int *dim){
  *
  * @return La funzione non restituisce un valore; aggiorna direttamente index.
  */
+
 void iMax(int vettore[], int dim, int *index){
     int max = vettore[0];
     *index = 0;
@@ -51,6 +53,7 @@ void iMax(int vettore[], int dim, int *index){
  *
  * @return Restituisce 0 al termine normale dell'esecuzione; restituisce un valore diverso in caso di errore.
  */
+
 int main(int argc, char *argv[]){
     int vettore[MAX], dim, target, index;
     lettura(vettore, &dim);

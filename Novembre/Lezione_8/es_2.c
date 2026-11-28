@@ -17,6 +17,7 @@ typedef struct{
  *
  * @return Restituisce una struttura Studente compilata con i dati letti.
  */
+
 Studente Lettura(){
     Studente s;
     printf("Inserire matricola (0 per STOP): ");
@@ -39,6 +40,7 @@ Studente Lettura(){
  *
  * @return Restituisce l'indice dello studente trovato oppure -1 se non è presente.
  */
+
 int ricerca(Studente *array, int i){
     Studente s;
 
@@ -62,6 +64,7 @@ int ricerca(Studente *array, int i){
  *
  * @return Restituisce 0 al termine normale dell'esecuzione; restituisce un valore diverso in caso di errore.
  */
+
 int main(int argc, char *argv[]){
     int i = 0;
     Studente array[MAX], temp;

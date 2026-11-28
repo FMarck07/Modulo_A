@@ -13,6 +13,7 @@
  *
  * @return Restituisce 1 se il carattere è presente, altrimenti 0.
  */
+
 int controllo(char stringa_s[], char stringa[], char c){
     int flag = 0, i = 0;
     while(stringa[i] != '\0'){
@@ -33,6 +34,7 @@ int controllo(char stringa_s[], char stringa[], char c){
  *
  * @return Restituisce 0 al termine normale dell'esecuzione; restituisce un valore diverso in caso di errore.
  */
+
 int main(int argc, char *argv[]) {
     char stringa[DIM];
     

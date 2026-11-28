@@ -8,6 +8,7 @@
  *
  * @return La funzione non restituisce un valore.
  */
+
 int divisori(int n){
     int somma_divisori = 0;
     for(int i = 1; i <= n/2; i++){
@@ -27,6 +28,7 @@ int divisori(int n){
  *
  * @return Restituisce 0 al termine normale dell'esecuzione; restituisce un valore diverso in caso di errore.
  */
+
 int main(int argc, char *argv[]){
     
     printf("Stampa dei numeri perfetti tra 1 e 10000\n");

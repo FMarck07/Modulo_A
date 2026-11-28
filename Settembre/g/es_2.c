@@ -9,6 +9,7 @@
  *
  * @return Restituisce il prodotto dei due fattori.
  */
+
 int calcola_prodotto(int n1, int n2){
     return n1 * n2;
 }
@@ -21,6 +22,7 @@ int calcola_prodotto(int n1, int n2){
  *
  * @return Restituisce 0 al termine normale dell'esecuzione; restituisce un valore diverso in caso di errore.
  */
+
 int main(int argc, char *argv[]){
     int n1, n2, prodotto, somma = 0;
 

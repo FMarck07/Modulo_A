@@ -11,6 +11,7 @@
  *
  * @return Restituisce l'importo convertito in sterline.
  */
+
 float EuroSterlina(int stipendio){
     return stipendio * 0.91;
 }
@@ -22,6 +23,7 @@ float EuroSterlina(int stipendio){
  *
  * @return Restituisce l'importo convertito in yen.
  */
+
 float EuroYen(int stipendio){
     return stipendio * 124.09;
 }

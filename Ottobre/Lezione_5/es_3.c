@@ -12,6 +12,7 @@
  *
  * @return Restituisce 1 se i caratteri sono uguali, altrimenti 0.
  */
+
 int uguale(char a, char b){
     a = tolower(a);
     b = tolower(b);
@@ -30,6 +31,7 @@ int uguale(char a, char b){
  *
  * @return Restituisce 0 al termine normale dell'esecuzione; restituisce un valore diverso in caso di errore.
  */
+
 int main(int argc, char *argv[]){
     printf("")
 

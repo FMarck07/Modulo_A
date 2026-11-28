@@ -12,6 +12,7 @@
  *
  * @return Restituisce 1 se i valori sono disuguali, altrimenti 0.
  */
+
 int disuguaglianza(int a, int b, int c){
     if(a <= b + c)
         return 1;
@@ -27,6 +28,7 @@ int disuguaglianza(int a, int b, int c){
  *
  * @return Restituisce 0 al termine normale dell'esecuzione; restituisce un valore diverso in caso di errore.
  */
+
 int main(int argc, char *argv[]){
     float a, b, c;
     printf("Inserisci a:");

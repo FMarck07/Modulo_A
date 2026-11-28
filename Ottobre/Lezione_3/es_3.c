@@ -12,6 +12,7 @@
  *
  * @return Restituisce un valore che indica l'esito della verifica.
  */
+
 int prova(int a, int b, int c){
     if(pow(a, 2) + pow(b, 2) == pow(c, 2) || 
     pow(c, 2) + pow(b, 2) == pow(a, 2) || 
@@ -24,6 +25,7 @@ int prova(int a, int b, int c){
  *
  * @return Restituisce il risultato calcolato dalla funzione.
  */
+
     pow(a, 2) + pow(c, 2) == pow(b, 2)){
         return 1;
     }else return 0;
@@ -37,6 +39,7 @@ int prova(int a, int b, int c){
  *
  * @return Restituisce 0 al termine normale dell'esecuzione; restituisce un valore diverso in caso di errore.
  */
+
 int main(int argc, char *argv[]){
     int a, b, c;
     printf("A: ");

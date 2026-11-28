@@ -10,6 +10,7 @@
  *
  * @return Restituisce un valore negativo, nullo o positivo secondo l'ordine dei due interi.
  */
+
 int confronta_interi(const void *a, const void *b) {
     int x = *(const int *) a;
     int y = *(const int *) b;
@@ -26,6 +27,7 @@ int confronta_interi(const void *a, const void *b) {
  *
  * @return Restituisce un valore negativo, nullo o positivo secondo l'ordine delle stringhe.
  */
+
 int confronta_stringhe(const void *a, const void *b) {
     const char *x = *(const char **) a;
     const char *y = *(const char **) b;
@@ -42,6 +44,7 @@ int confronta_stringhe(const void *a, const void *b) {
  *
  * @return Restituisce 0 al termine normale dell'esecuzione; restituisce un valore diverso in caso di errore.
  */
+
 int main(int argc, char *argv[]){
     int arr[] = {50, 12, 5, 7, 78, 1, 5};
     int n = sizeof(arr) / sizeof(arr[0]);

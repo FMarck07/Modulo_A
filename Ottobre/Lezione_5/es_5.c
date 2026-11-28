@@ -12,6 +12,7 @@
  *
  * @return Restituisce la somma delle potenze.
  */
+
 int somma_potenze(int a, int n){
     int somma = 0;
     for(int i = 1; i <= n; i++){
@@ -29,6 +30,7 @@ int somma_potenze(int a, int n){
  *
  * @return Restituisce 0 al termine normale dell'esecuzione; restituisce un valore diverso in caso di errore.
  */
+
 int main(int argc, char *argv[]){
     int a, b;
     printf("Inserisci a e n: ");

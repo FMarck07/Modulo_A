@@ -16,6 +16,7 @@ typedef struct{
  *
  * @return Restituisce 1 se le lezioni si sovrappongono, altrimenti 0.
  */
+
 int controllo(Lezione a, Lezione b){
     if(a.orario_inizio >= b.orario_inizio + b.durata || a.orario_inizio + a.durata <= b.orario_inizio){
         return 0;
@@ -30,6 +31,7 @@ int controllo(Lezione a, Lezione b){
  *
  * @return La funzione non restituisce un valore; modifica direttamente le due strutture.
  */
+
 void modifica(Lezione *a, Lezione *b){
     int differenza;
     if((*a).orario_inizio > (*b).orario_inizio){
@@ -47,6 +49,7 @@ void modifica(Lezione *a, Lezione *b){
  *
  * @return La funzione non restituisce un valore; aggiorna direttamente la struttura Lezione.
  */
+
 void lettura(Lezione *lezione){
     scanf("%d", &((*lezione).orario_inizio));
     scanf("%d", &((*lezione).durata));
@@ -60,6 +63,7 @@ void lettura(Lezione *lezione){
  *
  * @return Restituisce 0 al termine normale dell'esecuzione; restituisce un valore diverso in caso di errore.
  */
+
 int main(int argc, char *argv[]) {
     Lezione info, mate;
     

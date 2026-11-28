@@ -10,6 +10,7 @@
  *
  * @return Restituisce il quadrato di x.
  */
+
 float quadrato(float x){
     return pow(x, 2);
 }
@@ -21,6 +22,7 @@ float quadrato(float x){
  *
  * @return Restituisce il cubo di x.
  */
+
 float cubo(float x){
     return pow(x, 3);
 }
@@ -34,6 +36,7 @@ float cubo(float x){
  *
  * @return Restituisce 0 al termine normale dell'esecuzione; restituisce un valore diverso in caso di errore.
  */
+
 int main(int argc, char *argv[]){
     float numero;
     printf("Inserisci x:");

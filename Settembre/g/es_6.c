@@ -10,6 +10,7 @@
  *
  * @return La funzione non restituisce un valore; modifica direttamente i due interi.
  */
+
 void Scambia(int *n1, int *n2){
     int n = *n1;
     *n1 = *n2;
@@ -24,6 +25,7 @@ void Scambia(int *n1, int *n2){
  *
  * @return Restituisce 0 al termine normale dell'esecuzione; restituisce un valore diverso in caso di errore.
  */
+
 int main(int argc, char *argv[]){
     if(argc != 3){
         printf("Errore nel numero di argomenti\n");

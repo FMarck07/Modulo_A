@@ -15,6 +15,7 @@
  *
  * @return La funzione non restituisce un valore; aggiorna direttamente minimo, massimo e media.
  */
+
 void valori(int *arr, int dim, int *min, int *max, float *media){
     *min = *arr;
     *max = *arr;
@@ -39,6 +40,7 @@ void valori(int *arr, int dim, int *min, int *max, float *media){
  *
  * @return Restituisce 0 al termine normale dell'esecuzione; restituisce un valore diverso in caso di errore.
  */
+
 int main(int argc, char *argv[]){
     int array[MAX], temp, l = 0, min, max;
     float media = 0;

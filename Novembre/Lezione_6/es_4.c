@@ -10,6 +10,7 @@
  *
  * @return Restituisce il risultato della verifica.
  */
+
 int controllo(int vettore[]){
     for(int i = 0; i<DIM - 1; i++){
         if(vettore[i] >= vettore[i+1]){
@@ -27,6 +28,7 @@ int controllo(int vettore[]){
  *
  * @return Restituisce 0 al termine normale dell'esecuzione; restituisce un valore diverso in caso di errore.
  */
+
 int main(int argc, char *argv[]) {
     int vettore[DIM];
     printf("Inserisci 10 numeri:\n");

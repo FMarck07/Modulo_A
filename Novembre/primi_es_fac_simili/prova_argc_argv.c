@@ -14,6 +14,7 @@
  *
  * @return La funzione non restituisce un valore; aggiorna mascherata e occorrenze.
  */
+
 int rivela(char mascherata[], char segreta[], char c, int *occorrenze){
     int i = 0;
     while(segreta[i] != '\0'){
@@ -33,6 +34,7 @@ int rivela(char mascherata[], char segreta[], char c, int *occorrenze){
  *
  * @return Restituisce 0 al termine normale dell'esecuzione; restituisce un valore diverso in caso di errore.
  */
+
 int main(int argc, char *argv[]) {
     
     int vite = 6;

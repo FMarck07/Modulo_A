@@ -12,6 +12,7 @@
  *
  * @return Restituisce il numero di occorrenze trovate.
  */
+
 int cerca(int numbers[], int *index, int target){
     int count = 0;
     for(int i = 0; i < DIM; i++){
@@ -32,6 +33,7 @@ int cerca(int numbers[], int *index, int target){
  *
  * @return Restituisce 0 al termine normale dell'esecuzione; restituisce un valore diverso in caso di errore.
  */
+
 int main(int argc, char *argv[]) {
     int numbers[DIM], index[DIM], target, n;
 

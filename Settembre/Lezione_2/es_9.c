@@ -9,6 +9,7 @@
  *
  * @return Restituisce 0 al termine normale dell'esecuzione; restituisce un valore diverso in caso di errore.
  */
+
 int main(int argc, char *argv[]) {
     int ore_primo_giorno, minuti_primo_giorno, ore_secondo_giorno, minuti_secondo_giorno;
 

@@ -12,6 +12,7 @@
  *
  * @return Restituisce 0 al termine normale dell'esecuzione; restituisce un valore diverso in caso di errore.
  */
+
 int main(int argc, char *argv[]){
     char parola[MAX], parola2[MAX];
 

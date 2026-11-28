@@ -10,6 +10,7 @@
  *
  * @return Restituisce il fattoriale di n.
  */
+
 int fatt(int n){
     if(n <= 1) return 1;
     else return n * fatt(n - 1);
@@ -23,6 +24,7 @@ int fatt(int n){
  *
  * @return Restituisce 0 al termine normale dell'esecuzione; restituisce un valore diverso in caso di errore.
  */
+
 int main(int argc, char *argv[]){
     int n, f = 1;
     printf("Inserire N: ");

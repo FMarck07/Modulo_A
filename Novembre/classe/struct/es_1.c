@@ -22,6 +22,7 @@ typedef struct {
  *
  * @return Restituisce 0 al termine normale dell'esecuzione; restituisce un valore diverso in caso di errore.
  */
+
 int main(int argc, char *argv[]) {
     // Data di oggi (es. 15 maggio 2024)
     Data oggi = {15, 5, 2024};

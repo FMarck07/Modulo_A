@@ -9,6 +9,7 @@
  *
  * @return Restituisce 1 se il numero appartiene all'intervallo, altrimenti 0.
  */
+
 void controllo_numero_compreso(int low, int high, int *numero){
     do{
         printf("Inserisci un numero compreso tra %d e %d: ", low, high);
@@ -24,6 +25,7 @@ void controllo_numero_compreso(int low, int high, int *numero){
  *
  * @return Restituisce 0 al termine normale dell'esecuzione; restituisce un valore diverso in caso di errore.
  */
+
 int main(int argc, char *argv[]) {
     int numero;
     controllo_numero_compreso(0, 10, &numero);

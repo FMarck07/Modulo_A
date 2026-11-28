@@ -9,6 +9,7 @@
  *
  * @return Restituisce l'indice della prima occorrenza oppure -1 se il valore non è presente.
  */
+
 int cercaElemento(const int arr[], int size, int target) {
     for (int i = 0; i < size; i++) {
         if (arr[i] == target) {
@@ -26,6 +27,7 @@ int cercaElemento(const int arr[], int size, int target) {
  *
  * @return Restituisce il valore massimo oppure -1 se l'array è vuoto.
  */
+
 int trovaMassimo(const int arr[], int size) {
     if (size <= 0) {
         return -1;
@@ -47,6 +49,7 @@ int trovaMassimo(const int arr[], int size) {
  *
  * @return Restituisce 0 al termine normale dell'esecuzione; restituisce un valore diverso in caso di errore.
  */
+
 int main(int argc, char *argv[]) {
     int numbers[] = {14, 500, 29, 81, 42, 3, 90, -70, -900};
     int size = sizeof(numbers) / sizeof(numbers[0]);
